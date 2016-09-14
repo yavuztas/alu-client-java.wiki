@@ -9,4 +9,4 @@
 * Has capability of token payment
 (tested, see [TokenPaymentTest.java](https://github.com/Wmedya/alu-client-java/blob/master/src/test/java/com/wmedya/payu/client/test/TokenPaymentTest.java))
 * Has capability of consuming IPN request
-(tested, see [ReceiveIPNRequestTest.java](https://github.com/Wmedya/alu-client-java/blob/master/src/test/java/com/wmedya/payu/client/test/ReceiveIPNRequest.java))
+(tested, see [ReceiveIPNTest.java](https://github.com/Wmedya/alu-client-java/blob/master/src/test/java/com/wmedya/payu/client/test/ReceiveIPNTest.java))
