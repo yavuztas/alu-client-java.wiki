@@ -6,5 +6,7 @@
 (tested, see [BasicPaymentTest.java](https://github.com/Wmedya/alu-client-java/blob/master/src/test/java/com/wmedya/payu/client/test/BasicPaymentTest.java))
 * Has capability of basic payment with cards with 3DS  
 (tested, see [BasicPaymentTest.java](https://github.com/Wmedya/alu-client-java/blob/master/src/test/java/com/wmedya/payu/client/test/BasicPaymentTest.java))
-* Has capability of pay by click and token payment (not tested)
-* Has capability of wire payment (not tested)
+* Has capability of token payment
+(tested, see [TokenPaymentTest.java](https://github.com/Wmedya/alu-client-java/blob/master/src/test/java/com/wmedya/payu/client/test/TokenPaymentTest.java))
+* Has capability of consuming IPN request
+(tested, see [ReceiveIPNRequestTest.java](https://github.com/Wmedya/alu-client-java/blob/master/src/test/java/com/wmedya/payu/client/test/ReceiveIPNRequest.java))
