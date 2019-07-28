@@ -14,12 +14,8 @@
 * Added validation order to calculate the hash with fields in order
 
 ### alu-client-java version 1.0.0 (2015-05-29)
-* Create payu request with OOP way
-* Has capability of basic payment with cards without 3DS  
-(tested, see [BasicPaymentTest.java](https://github.com/Wmedya/alu-client-java/blob/master/src/test/java/com/wmedya/payu/client/test/BasicPaymentTest.java))
-* Has capability of basic payment with cards with 3DS  
-(tested, see [BasicPaymentTest.java](https://github.com/Wmedya/alu-client-java/blob/master/src/test/java/com/wmedya/payu/client/test/BasicPaymentTest.java))
-* Has capability of token payment
-(tested, see [TokenPaymentTest.java](https://github.com/Wmedya/alu-client-java/blob/master/src/test/java/com/wmedya/payu/client/test/TokenPaymentTest.java))
-* Has capability of consuming IPN request
-(tested, see [ReceiveIPNTest.java](https://github.com/Wmedya/alu-client-java/blob/master/src/test/java/com/wmedya/payu/client/test/ReceiveIPNTest.java))
+* Create Payu request in an OOP way
+* Ability of basic payment with cards without 3DS, see [BasicPaymentTest.java](https://github.com/Wmedya/alu-client-java/blob/master/src/test/java/com/wmedya/payu/client/test/BasicPaymentTest.java)
+* Ability of basic payment with cards with 3DS, see [BasicPaymentTest.java](https://github.com/Wmedya/alu-client-java/blob/master/src/test/java/com/wmedya/payu/client/test/BasicPaymentTest.java)
+* Ability of token payment, see [TokenPaymentTest.java](https://github.com/Wmedya/alu-client-java/blob/master/src/test/java/com/wmedya/payu/client/test/TokenPaymentTest.java)
+* Ability of consuming IPN request, see [ReceiveIPNTest.java](https://github.com/Wmedya/alu-client-java/blob/master/src/test/java/com/wmedya/payu/client/test/ReceiveIPNTest.java)
